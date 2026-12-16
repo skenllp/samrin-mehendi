@@ -32,6 +32,16 @@ if (MUSIC) {
   const audio = new Audio(MUSIC), button = $('#music');
   audio.loop = true; button.hidden = false;
   button.onclick = () => audio.paused ? audio.play() : audio.pause();
+
+  // Play on load; if the browser blocks it, start on the guest's first tap or key press.
+  const events = ['click', 'touchend', 'keydown'];
+  const stop = () => events.forEach(n => document.removeEventListener(n, start));
+  const start = e => {
+    if (e && button.contains(e.target)) return stop(); // the button handles itself
+    audio.play().then(stop).catch(() => {});
+  };
+  events.forEach(n => document.addEventListener(n, start));
+  start();
   audio.onplay = () => { button.textContent = '❚❚'; button.ariaLabel = 'Pause music'; };
   audio.onpause = () => { button.textContent = '♪'; button.ariaLabel = 'Play music'; };
 }
