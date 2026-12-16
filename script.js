@@ -1,4 +1,4 @@
-const MUSIC = ''; // e.g. 'assets/music.mp3'
+const MUSIC = 'assets/music.mp3';
 const TARGET = new Date('2026-12-23T18:00:00+05:30').getTime();
 const VENUE = 'Royal Convention Centre, Marampally, Aluva, Ernakulam';
 const $ = s => document.querySelector(s);
