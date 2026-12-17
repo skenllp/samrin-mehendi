@@ -1,5 +1,6 @@
 @font-face{font-family:'Great Vibes';font-weight:400;font-display:swap;src:url(assets/script.woff2) format('woff2')}
 @font-face{font-family:'Allura';font-weight:400;font-display:swap;src:url(assets/name.woff2) format('woff2')}
+@font-face{font-family:'Trajan Pro';font-weight:400;font-display:swap;src:url(assets/trajan.woff2) format('woff2')}
 @font-face{font-family:'Cormorant Garamond';font-weight:500;font-display:swap;src:url(assets/serif-500.woff2) format('woff2')}
 @font-face{font-family:'Cormorant Garamond';font-weight:600;font-display:swap;src:url(assets/serif-600.woff2) format('woff2')}
 :root{--ivory:#F8F1E5;--olive:#485438;--gold:#C4A36B}
@@ -15,7 +16,7 @@ img{max-width:100%;height:auto;display:block;margin:auto}
 .lantern.l{left:5%}.lantern.r{right:5%;animation-delay:-2.5s}
 .title{position:relative;padding:0 14%}
 .small{letter-spacing:.14em;font-size:.82rem}
-h1 span{display:block;font-size:clamp(3.8rem,23cqw,7.2rem);line-height:1.2;font-weight:400}
+h1 span{display:block;font:400 clamp(2.5rem,15cqw,4.6rem)/1.4 'Trajan Pro',serif;white-space:nowrap}
 h1 em,.script{display:block;font:400 clamp(2.3rem,12.5cqw,3.9rem)/1.3 'Great Vibes',cursive;color:#8a6a35;white-space:nowrap}
 h1{font-family:'Allura',cursive;font-weight:400}h1 em{font-family:'Allura',cursive;font-size:clamp(2.4rem,13cqw,4.1rem)}
 .mid{font-size:clamp(1.8rem,9cqw,2.8rem)}
