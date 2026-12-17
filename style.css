@@ -1,3 +1,4 @@
+@font-face{font-family:'Allura';font-weight:400;font-display:swap;src:url(assets/name.woff2) format('woff2')}
 @font-face{font-family:'Trajan Pro';font-weight:400;font-display:swap;src:url(assets/trajan.woff2) format('woff2')}
 @font-face{font-family:'Trajan Pro';font-weight:700;font-display:swap;src:url(assets/trajan-bold.woff2) format('woff2')}
 :root{--ivory:#F8F1E5;--olive:#485438;--gold:#C4A36B}
@@ -15,7 +16,7 @@ img{max-width:100%;height:auto;display:block;margin:auto}
 .small{letter-spacing:.1em;font-size:.78rem}
 h1 span{display:block;font:700 clamp(2.5rem,15cqw,4.6rem)/1.4 'Trajan Pro',serif;white-space:nowrap}
 h1 em,.script{display:block;font:700 clamp(1.4rem,7.6cqw,2.4rem)/1.4 'Trajan Pro',serif;color:#8a6a35;white-space:nowrap}
-h1 em{font-style:normal}
+h1 em{font:400 clamp(2.4rem,13cqw,4.1rem)/1.3 'Allura',cursive}
 .mid{font-size:clamp(1.3rem,7cqw,2.1rem)}.count.mid{white-space:normal}
 .quote{margin-top:12px;font-size:.92rem}
 .hands{position:relative;width:76%;margin-top:12px;-webkit-mask:linear-gradient(90deg,transparent,#000 22%),linear-gradient(transparent,#000 22%);-webkit-mask-composite:source-in;mask:linear-gradient(90deg,transparent,#000 22%),linear-gradient(transparent,#000 22%);mask-composite:intersect}
